@@ -1,31 +1,24 @@
 # Bhavya Kumar
 
-MCA Cyber Security student at JECRC University, Jaipur. I'm working towards a career in cloud security, with a particular interest in Google Cloud, security automation and threat detection.
+I’m an MCA Cyber Security student at JECRC University in Jaipur, working toward a Cloud Security Engineer role. I use Google Cloud, Python and Terraform to study how access is granted and how suspicious activity shows up in logs.
 
 ## Projects
 
 ### [GCP Cloud Security Lab](https://github.com/bhavya19741/GCP-Cloud-Security-Lab)
 
-A Python-based lab for reviewing IAM policies, storage configurations, audit logs and firewall rules. It produces JSON findings and a consolidated HTML report with remediation guidance.
+[Explore 20 synthetic findings](https://bhavya19741.github.io/GCP-Cloud-Security-Lab/) across IAM, storage, firewall rules and audit logs. The optional read-only IAM client uses Application Default Credentials and prints severity counts. CI exercises it with mocks.
 
-- Four auditing modules and 20 findings across synthetic test datasets.
-- Four automated integration tests, with CI on Windows and Ubuntu.
-- Bandit static analysis integrated into GitHub Actions.
+### [Terraform storage guardrails](https://github.com/bhavya19741/terraform-gcp-storage-guardrails)
 
-[View the assessment dashboard](https://bhavya19741.github.io/GCP-Cloud-Security-Lab/) · [CI runs](https://github.com/bhavya19741/GCP-Cloud-Security-Lab/actions)
+A Google Cloud Storage module for investigation exports. Mocked plan tests check public access prevention, uniform access, versioning and lifecycle rules without provisioning a bucket.
 
-The current version works offline; live GCP integration is a future goal.
+### [SOC authentication detection](https://github.com/bhavya19741/soc-auth-detection)
+
+A Python detector correlates failed logins with a later success for the same account and IP. Raise the sample threshold from five to six to see why the alert disappears.
 
 ### [Python Cybersecurity Toolkit](https://github.com/bhavya19741/Python-Cybersecurity-Toolkit)
 
-Small command-line utilities for password checks, SHA-256 hashing, authentication log analysis and authorized TCP port checks.
-
-## Technical interests
-
-- Cloud: GCP, IAM, storage security and network security
-- Programming: Python, C++
-- Systems and tools: Linux, Git, GitHub Actions, Wireshark, Nmap
-- Currently studying: SIEM, incident response and cloud security automation
+Small command-line exercises in file integrity, password rules and log analysis. Run the tests with Python’s standard library.
 
 ## Certifications and training
 
